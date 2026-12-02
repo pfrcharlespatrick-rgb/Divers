@@ -204,3 +204,60 @@ arrosage/
 
 Manuel du contrôleur *Hydro-Rain HRC 100-C*, modèle 04056. Assistance
 Hydro-Rain : 1-888-493-7672.
+
+---
+
+# Dossier JFK décodé
+
+**→ [Ouvrir le site](https://pfrcharlespatrick-rgb.github.io/Divers/jfk/)**
+
+Le rapport *What We Know Now: The Status of JFK Assassination Files Since
+Executive Order 14176* (commission de surveillance de la Chambre des
+représentants, 30 novembre 2026, 73 pages en anglais), expliqué en français,
+étape par étape.
+
+## Les treize pièces
+
+| Pièce | Ce qu'on y trouve |
+|---|---|
+| **L'essentiel** | Le rapport en cinq phrases et six chiffres. |
+| **Le document** | Qui l'a écrit, pourquoi maintenant, ce qu'il s'interdit de faire. |
+| **Dallas, 22 novembre 1963** | La chronologie heure par heure et le plan cliquable de Dealey Plaza. |
+| **Soixante ans d'enquêtes** | Les onze déclarations officielles, de 1963 à 2013, en frise. |
+| **Ce qu'on sait maintenant** | Les sept révélations : ce qui est nouveau, ce que ça ne prouve pas. |
+| **La mécanique du secret** | La loi de 1992, les vagues de publication, les manquements des Archives. |
+| **Ce qui manque encore** | L'inventaire des documents obtenus, refusés ou introuvables. |
+| **Lire avec recul** | Notre lecture critique : limites, voix sceptiques, sondages. |
+| **Qui produit le savoir** | Les familles de sources et les ouvrages qui ont fait date. |
+| **Vidéothèque** | Dix-neuf vidéos de chaînes officielles, avec repères horaires. |
+| **Qui est qui, lexique, sources** | Quarante noms, trente-six sigles, tous les liens pour vérifier. |
+
+## Ce qui vient d'où
+
+- **Du rapport** : tout ce qui porte une référence de page (p. X).
+- **D'ailleurs** : la chronologie du 22 novembre (rapport Warren), les sondages
+  Gallup, le recensement des témoins par le HSCA, la bibliographie. C'est
+  signalé « hors rapport » à chaque fois.
+- **De nous** : la pièce « Lire avec recul » et l'encadré « Ce que ça ne prouve
+  pas » de chaque révélation.
+
+Chaque affirmation porte une étiquette : document, témoignage, interprétation
+du rapport, ou contesté.
+
+## Sous le capot
+
+```
+jfk/
+├── index.html              la page, ses textes et le plan de Dealey Plaza
+├── rapport-source.pdf      le rapport d'origine
+└── assets/
+    ├── css/app.css         mise en page, thème clair et sombre
+    ├── js/donnees.js       enquêtes, révélations, chronologies, lexique, sources
+    ├── js/app.js           frise, plan, graphiques, recherche, vidéos
+    ├── img/                32 photographies du domaine public (Wikimedia Commons)
+    ├── polices/            Source Serif 4, Public Sans, Courier Prime
+    └── icones/
+```
+
+Aucune dépendance. Les vidéos se lisent sur YouTube ; tout le reste fonctionne
+sans connexion.

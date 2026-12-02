@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossier JFK décodé</title>
+<meta name="description" content="Le rapport du Congrès américain du 30 novembre 2026 sur les archives de l'assassinat de John F. Kennedy, expliqué pas à pas : contexte, soixante ans d'enquêtes, révélations, zones d'ombre, sources.">
+<meta name="theme-color" content="#11161c">
+<link rel="icon" href="assets/icones/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+
+<header class="barre">
+  <button id="btn-menu" type="button" aria-controls="sommaire" aria-expanded="false">Sommaire</button>
+  <a class="marque" href="#accueil">Dossier JFK</a>
+  <span class="ou" id="ou">Le rapport du Congrès du 30 novembre 2026, expliqué</span>
+</header>
+<div class="progres" aria-hidden="true"><i id="progres"></i></div>
+
+<div class="page">
+
+<nav class="sommaire" id="sommaire" aria-label="Sommaire du dossier">
+  <h2>Le dossier</h2>
+  <ol>
+    <li><a href="#accueil"><span class="n">00</span><span>L’essentiel</span></a></li>
+    <li><a href="#document"><span class="n">01</span><span>Le document</span></a></li>
+    <li><a href="#dallas"><span class="n">02</span><span>Dallas, 22 novembre 1963</span></a></li>
+    <li><a href="#enquetes"><span class="n">03</span><span>Soixante ans d’enquêtes</span></a></li>
+    <li><a href="#revelations"><span class="n">04</span><span>Ce qu’on sait maintenant</span></a></li>
+    <li><a href="#secret"><span class="n">05</span><span>La mécanique du secret</span></a></li>
+    <li><a href="#manques"><span class="n">06</span><span>Ce qui manque encore</span></a></li>
+    <li><a href="#recul"><span class="n">07</span><span>Lire avec recul</span></a></li>
+  </ol>
+  <div class="groupe">Pour aller plus loin</div>
+  <ol>
+    <li><a href="#savoirs"><span class="n">08</span><span>Qui produit le savoir</span></a></li>
+    <li><a href="#videos"><span class="n">09</span><span>Vidéothèque</span></a></li>
+    <li><a href="#personnages"><span class="n">10</span><span>Qui est qui</span></a></li>
+    <li><a href="#lexique"><span class="n">11</span><span>Lexique</span></a></li>
+    <li><a href="#sources"><span class="n">12</span><span>Sources et crédits</span></a></li>
+  </ol>
+  <p class="pied">Les mots soulignés en pointillé ouvrent leur définition. Chaque affirmation renvoie à une page du rapport.</p>
+</nav>
+
+<main id="contenu">
+
+<!-- ═════════ 00 · L'ESSENTIEL ═════════ -->
+<section class="piece" id="accueil" data-titre="L’essentiel">
+  <div class="ouverture">
+    <div>
+      <p class="cote">Décret présidentiel nᵒ <b>14176</b> · Rapport du <b>30 novembre 2026</b></p>
+      <h1>JFK : ce que l’on sait <em>maintenant</em></h1>
+      <p class="sous">Soixante-trois ans après Dallas, le Congrès américain publie le bilan des archives enfin ouvertes. 73 pages denses, en anglais, pleines de sigles. Ce site les déplie, étape par étape.</p>
+      <div class="actions">
+        <a class="bouton plein" href="#document">Commencer la lecture</a>
+        <a class="bouton" href="#revelations">Aller aux 7 révélations</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="assets/img/jfk-portrait.jpg" alt="Portrait de John F. Kennedy, souriant, en costume sombre" width="640" height="800">
+      <span class="tampon">Déclassifié</span>
+      <figcaption class="credit">John F. Kennedy, 11 juillet 1963. Photo Cecil Stoughton, Maison-Blanche, domaine public.</figcaption>
+    </figure>
+  </div>
+
+  <div class="chiffres" aria-label="Le rapport en chiffres">
+    <div><b>2 709</b><span>documents publiés sans caviardage depuis mars 2025</span></div>
+    <div><b>≈ 100 000</b><span>pages jusque-là cachées en tout ou en partie</span></div>
+    <div><b>15</b><span>agences d’origine, la CIA pour plus de la moitié</span></div>
+    <div><b>11</b><span>déclarations officielles sur l’affaire depuis 1963</span></div>
+    <div><b>7</b><span>révélations que les enquêtes précédentes ignoraient</span></div>
+    <div><b>0</b><span>preuve d’un tort causé à la sécurité nationale par ces publications</span></div>
+  </div>
+
+  <h3>L’essentiel en cinq phrases</h3>
+  <div class="prose">
+    <ol>
+      <li><strong>Presque tout est public.</strong> Le décret de janvier 2025 a fait sortir les derniers passages noircis des archives. Le rapport en dresse le bilan.</li>
+      <li><strong>Le rapport ne dit pas qui a tué Kennedy.</strong> Il le précise lui-même : ce n’est pas une enquête, c’est un examen des archives. <mark>Il ne résout pas le crime.</mark></li>
+      <li><strong>Il montre que la CIA en savait plus qu’elle ne l’a dit.</strong> Elle suivait Oswald depuis 1959 et l’a caché à trois enquêtes successives.</li>
+      <li><strong>Le secret n’était pas justifié.</strong> Le comité ne voit aucun dommage causé par ces publications, que la CIA jugeait dangereuses depuis des décennies.</li>
+      <li><strong>La loi n’est pas encore entièrement appliquée.</strong> Des cartons restent fermés et des milliers de décisions d’archivage sont introuvables.</li>
+    </ol>
+  </div>
+
+  <h3>Déclassifiez vous-même</h3>
+  <p class="prose">Voici à quoi ressemblait le dossier avant 2023. Touchez une barre noire pour découvrir ce qu’elle cachait, et depuis quand on le sait.</p>
+  <div class="caviars" id="caviars" style="margin-top:.9rem">
+    <p>L’agent qui lisait le courrier d’Oswald s’appelait <button class="noir" type="button">Reuben Efron</button><span class="an">nom révélé en 2023</span></p>
+    <p>« Howard », le contact des étudiants cubains, était <button class="noir" type="button">George Joannides</button><span class="an">confirmé en 2025</span></p>
+    <p>En 1961, <button class="noir" type="button">47 %</button><span class="an">chiffre révélé en 2025</span> des attachés politiques des ambassades étaient des agents de la CIA.</p>
+    <p>Le programme d’infiltration du comité pro-Castro s’appelait <button class="noir" type="button">AMSANTA</button><span class="an">nom révélé en 2025</span></p>
+    <p>Trois semaines après Dallas, Robert Kennedy fait dire à Moscou qu’il croit à <button class="noir" type="button">un vaste complot politique</button><span class="an">confirmé par un document en 2025</span></p>
+  </div>
+  <div class="suite"><a href="#document">Suite : le document →</a></div>
+</section>
+
+<!-- ═════════ 01 · LE DOCUMENT ═════════ -->
+<section class="piece" id="document" data-titre="Le document">
+  <header class="entete">
+    <p class="cote">Pièce <b>01</b> · Mise en contexte</p>
+    <h2>Le document : qui parle, et pour dire quoi</h2>
+    <p class="chapo">Avant de lire un rapport, il faut savoir qui l’a écrit, pourquoi, et ce qu’il s’interdit de faire.</p>
+  </header>
+
+  <div class="deux">
+    <div class="carte">
+      <h4>Carte d’identité</h4>
+      <ul>
+        <li><strong>Titre :</strong> <i>What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176</i></li>
+        <li><strong>Date :</strong> 30 novembre 2026</li>
+        <li><strong>Auteur :</strong> les services de la commission de surveillance de la Chambre des représentants, présidée par James Comer</li>
+        <li><strong>Base :</strong> les travaux du groupe de travail sur la déclassification des secrets fédéraux, présidé par Anna Paulina Luna, avec Robert Garcia pour l’opposition</li>
+        <li><strong>Longueur :</strong> 73 pages, 7 chapitres, 3 annexes</li>
+      </ul>
+      <p class="petit" id="lien-pdf" hidden><a href="rapport-source.pdf">Ouvrir le rapport original (PDF, en anglais)</a></p>
+    </div>
+    <div class="carte">
+      <h4>Les trois questions qu’il se pose</h4>
+      <ol style="padding-left:1.2rem;display:grid;gap:.45rem">
+        <li><strong>La loi a-t-elle été respectée ?</strong> Tout ce que l’État détient sur l’assassinat est-il public ?<br><span class="petit">Réponse : en grande partie, pas entièrement.</span></li>
+        <li><strong>Que sait-on de nouveau ?</strong><br><span class="petit">Réponse : sept faits, détaillés à la pièce 04.</span></li>
+        <li><strong>Comment éviter que cela se reproduise ?</strong><br><span class="petit">Réponse : sept recommandations, à la pièce 06.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <h3>Ce que le rapport n’est pas</h3>
+  <blockquote>
+    <p>Ce rapport n’est pas une enquête. C’est un examen d’archives. Il ne traite pas des théories du complot. Il ne résout pas, et ne peut pas résoudre, le crime de l’assassinat de Kennedy.</p>
+    <footer>Introduction du rapport, p. 5</footer>
+    <details class="vo"><summary>Texte original</summary><p>This report is not an investigation. It is a review of records. It does not address conspiracy theories. It does not, and cannot, solve the crime of Kennedy’s assassination.</p></details>
+  </blockquote>
+  <div class="prose" style="margin-top:1rem">
+    <p>Son angle est institutionnel : comment une démocratie finit-elle par obtenir de ses services secrets les documents d’un crime vieux de soixante ans ? Le rapport raconte donc deux histoires à la fois. Celle de l’assassinat, et celle du secret qui l’a entouré.</p>
+  </div>
+
+  <h3>Pourquoi maintenant</h3>
+  <div class="prose">
+    <p>Une loi de 1992 obligeait l’État à tout publier avant le 26 octobre 2017. À cette date, à la demande de la CIA et du FBI, le président Trump accorde un report. Le président Biden en accorde d’autres. Le 23 janvier 2025, revenu à la Maison-Blanche, Donald Trump signe le décret 14176 :</p>
+  </div>
+  <blockquote style="margin-top:.9rem">
+    <p>J’ai maintenant établi que le maintien du caviardage et de la rétention d’informations sur l’assassinat du président John F. Kennedy n’est pas conforme à l’intérêt public, et que la publication de ces documents aurait dû avoir lieu depuis longtemps.</p>
+    <footer>Décret 14176, cité p. 6</footer>
+  </blockquote>
+  <div class="prose" style="margin-top:1rem">
+    <p>Aucun plan de déclassification n’est rendu public. Les Archives nationales mettent simplement les fichiers en ligne à partir du 18 mars 2025. Le Congrès tient deux auditions, entend dix témoins sous serment, puis rédige ce bilan.</p>
+  </div>
+
+  <h3>Le plan du rapport, et où le retrouver ici</h3>
+  <ol class="chapitres">
+    <li><a href="#secret"><span class="ch">Chapitre 1 · p. 6-7</span><strong>Ce que le décret a accompli</strong><span class="d">2 709 documents de 15 agences.</span></a></li>
+    <li><a href="#videos"><span class="ch">Chapitre 2 · p. 8-13</span><strong>Les auditions</strong><span class="d">Dix témoins, des avis opposés. À voir en vidéo.</span></a></li>
+    <li><a href="#enquetes"><span class="ch">Chapitre 3 · p. 14-25</span><strong>Onze déclarations officielles</strong><span class="d">De 1963 à 2013, ce que l’État a dit.</span></a></li>
+    <li><a href="#revelations"><span class="ch">Chapitre 4 · p. 26-43</span><strong>Sept divulgations</strong><span class="d">Le cœur du rapport.</span></a></li>
+    <li><a href="#secret"><span class="ch">Chapitre 5 · p. 45-49</span><strong>La persistance du secret</strong><span class="d">D’où vient la culture du secret.</span></a></li>
+    <li><a href="#secret"><span class="ch">Chapitre 6 · p. 50-60</span><strong>La loi de 1992</strong><span class="d">Ses succès, et ce que les Archives n’ont pas fait.</span></a></li>
+    <li><a href="#manques"><span class="ch">Chapitre 7 · p. 61-62</span><strong>Recommandations</strong><span class="d">Sept demandes au prochain Congrès.</span></a></li>
+    <li><a href="#manques"><span class="ch">Annexes A et C · p. 63-71</span><strong>Documents obtenus, documents refusés</strong><span class="d">L’inventaire de ce qui manque.</span></a></li>
+    <li><a href="#manques"><span class="ch">Annexe B · p. 66-68</span><strong>La lettre de Jack Ruby</strong><span class="d">Une pièce authentifiée, sans jugement sur le fond.</span></a></li>
+  </ol>
+
+  <h3>Comment ce site classe les affirmations</h3>
+  <p class="prose">Toutes les affirmations n’ont pas le même poids. Chacune porte ici une étiquette.</p>
+  <div class="legende" style="margin-top:.8rem">
+    <span class="etiq etabli"><span>Établi par un document</span></span>
+    <span class="etiq temoin"><span>Témoignage</span></span>
+    <span class="etiq interp"><span>Interprétation du rapport</span></span>
+    <span class="etiq conteste"><span>Contesté ou à nuancer</span></span>
+  </div>
+  <div class="suite"><a href="#dallas">Suite : Dallas, 22 novembre 1963 →</a></div>
+</section>
+
+<!-- ═════════ 02 · DALLAS ═════════ -->
+<section class="piece" id="dallas" data-titre="Dallas, 22 novembre 1963">
+  <header class="entete">
+    <p class="cote">Pièce <b>02</b> · Les faits de départ</p>
+    <h2>Dallas, 22 novembre 1963</h2>
+    <p class="chapo">Un président abattu en plein jour, puis le suspect tué à son tour devant les caméras. Il n’y aura jamais de procès. Tout le reste découle de ces 48 heures.</p>
+  </header>
+
+  <figure class="img">
+    <img src="assets/img/cortege.jpg" alt="La limousine présidentielle décapotable dans une rue de Dallas, le président et son épouse à l'arrière, le gouverneur Connally devant eux" width="1280" height="640" loading="lazy">
+    <figcaption class="credit">Le cortège dans Dallas, quelques minutes avant les tirs. Photo Walt Cisco, Dallas Morning News, domaine public.</figcaption>
+  </figure>
+
+  <h3>Heure par heure</h3>
+  <div class="onglets" role="tablist" aria-label="Jours" id="jours"></div>
+  <ol class="chrono" id="chrono"></ol>
+  <p class="petit" style="margin-top:.6rem">Heures locales de Dallas. Sources : rapport Warren (1964) et rapport de 2026 pour les deux derniers éléments.</p>
+  <div class="duo" style="margin-top:1.4rem">
+    <figure class="img">
+      <img src="assets/img/love-field.jpg" alt="John et Jacqueline Kennedy, un bouquet de roses rouges dans les bras, saluent la foule au pied de l'avion" width="960" height="954" loading="lazy">
+      <figcaption class="credit">11 h 40 : l’arrivée à l’aéroport de Love Field. Photo Cecil Stoughton, domaine public.</figcaption>
+    </figure>
+    <figure class="img">
+      <img src="assets/img/serment-lbj.jpg" alt="Lyndon Johnson prête serment dans l'avion présidentiel, Jacqueline Kennedy à ses côtés" width="1280" height="1013" loading="lazy">
+      <figcaption class="credit">14 h 38 : Lyndon Johnson prête serment à bord de l’avion, Jacqueline Kennedy à ses côtés. Photo Cecil Stoughton, domaine public.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Les lieux : Dealey Plaza</h3>
+  <p class="prose">Toute la controverse tient dans ce carrefour. D’où venaient les tirs ? Touchez un numéro.</p>
+  <div class="plan" style="margin-top:1rem">
+    <figure>
+      <svg viewBox="0 0 760 430" role="img" aria-label="Plan simplifié de Dealey Plaza : le cortège remonte Houston Street, tourne à gauche sur Elm Street devant le dépôt de livres, et descend vers le pont de chemin de fer en longeant la butte herbeuse" id="plan-svg">
+        <defs>
+          <marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker>
+        </defs>
+        <g style="color:var(--encre)">
+          <!-- butte herbeuse -->
+          <path d="M255 150 L520 132 L560 175 C470 195 390 225 260 262 Z" fill="var(--p-etabli)" opacity=".16"/>
+          <!-- voies ferrées -->
+          <g stroke="currentColor" stroke-width="1.2" opacity=".5" fill="none">
+            <path d="M112 268 L300 40"/><path d="M96 268 L270 40"/><path d="M128 268 L330 40"/>
+          </g>
+          <!-- rues -->
+          <g fill="none" stroke="var(--creux)" stroke-linecap="round">
+            <path d="M665 60 L665 420" stroke-width="40"/>
+            <path d="M665 160 C560 170 420 240 110 305" stroke-width="30"/>
+            <path d="M690 330 L110 330" stroke-width="30"/>
+            <path d="M690 400 C500 398 300 380 110 356" stroke-width="30"/>
+          </g>
+          <g fill="none" stroke="currentColor" stroke-width="1" opacity=".35">
+            <path d="M645 60 L645 148"/><path d="M685 60 L685 420"/>
+          </g>
+          <!-- pont -->
+          <rect x="92" y="268" width="36" height="112" fill="currentColor" opacity=".8"/>
+          <!-- dépôt de livres -->
+          <rect x="556" y="86" width="82" height="62" fill="var(--v-complot)" opacity=".85"/>
+          <!-- pergola et palissade -->
+          <path d="M390 152 Q430 130 470 148" fill="none" stroke="currentColor" stroke-width="5" opacity=".55"/>
+          <path d="M262 168 L372 150" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="3 4"/>
+          <!-- lignes de tir -->
+          <path d="M634 146 L416 226" fill="none" stroke="var(--v-seul)" stroke-width="2"/>
+          <path d="M335 166 L402 224" fill="none" stroke="var(--v-complot)" stroke-width="2" stroke-dasharray="5 5"/>
+          <!-- trajet du cortège -->
+          <path d="M700 330 L665 330 L665 172 C570 176 430 236 150 300" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 6" marker-end="url(#fl)"/>
+          <!-- libellés -->
+          <g font-family="Public Sans, system-ui, sans-serif" font-size="12" fill="currentColor">
+            <text x="700" y="250" transform="rotate(90 700 250)" text-anchor="middle">Houston Street</text>
+            <text x="250" y="292" transform="rotate(-12 250 292)">Elm Street</text>
+            <text x="470" y="335">Main Street</text>
+            <text x="470" y="402">Commerce Street</text>
+            <text x="597" y="78" text-anchor="middle" font-weight="700">Dépôt de livres</text>
+            <text x="318" y="140" text-anchor="middle">palissade</text>
+            <text x="110" y="398" text-anchor="middle">pont</text>
+            <text x="186" y="60" text-anchor="middle">gare de triage</text>
+            <text x="476" y="192" fill="var(--v-seul)" font-weight="700" text-anchor="middle">≈ 80 m</text>
+            <text x="730" y="40" text-anchor="middle" font-weight="700">N</text>
+          </g>
+          <path d="M730 86 L730 50" stroke="currentColor" stroke-width="1.5" marker-end="url(#fl)" fill="none"/>
+        </g>
+        <g id="plan-pts"></g>
+      </svg>
+      <figcaption class="petit" style="margin-top:.5rem">Schéma simplifié, sans échelle. Trait bleu : la ligne de tir retenue par la Commission Warren. Tirets orange : le tir supposé depuis la palissade, retenu par le HSCA en 1979 et contesté depuis. Pointillés : le trajet du cortège.</figcaption>
+    </figure>
+    <div>
+      <div class="panneau" id="plan-panneau" aria-live="polite"></div>
+      <ul class="liste-pts" id="plan-liste"></ul>
+    </div>
+  </div>
+
+  <div class="duo" style="margin-top:1.6rem">
+    <figure class="img">
+      <img src="assets/img/dealey-aerien.jpg" alt="Vue aérienne en noir et blanc de Dealey Plaza" width="500" height="597" loading="lazy">
+      <figcaption class="credit">Vue aérienne de Dealey Plaza, pièce CE 876 de la Commission Warren. Domaine public.</figcaption>
+    </figure>
+    <figure class="img">
+      <img src="assets/img/tsbd.jpg" alt="Des policiers armés devant l'entrée du dépôt de livres scolaires du Texas" width="500" height="749" loading="lazy">
+      <figcaption class="credit">La police de Dallas boucle l’entrée du dépôt de livres, 22 ou 23 novembre 1963. Domaine public.</figcaption>
+    </figure>
+    <figure class="img">
+      <img src="assets/img/dealey-2003.jpg" alt="Dealey Plaza en couleur : une pelouse, Elm Street, et au fond un immeuble de briques rouges" width="1280" height="865" loading="lazy">
+      <figcaption class="credit">La place en 2003. L’immeuble de briques, à gauche, est l’ancien dépôt de livres, devenu musée. Photo Brodie319, domaine public.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Les deux hommes de l’affaire</h3>
+  <div class="duo">
+    <figure class="img">
+      <img src="assets/img/oswald-fiche.jpg" alt="Fiche d'identité judiciaire de Lee Harvey Oswald, de face et de profil" width="960" height="599" loading="lazy">
+      <figcaption class="credit"><strong>Lee Harvey Oswald</strong>, 24 ans. Ancien Marine, passé en URSS de 1959 à 1962, revenu au Texas. Arrêté 80 minutes après les tirs. Photo police de Dallas, domaine public.</figcaption>
+    </figure>
+    <figure class="img">
+      <img src="assets/img/ruby.jpg" alt="Photo d'identité judiciaire de Jack Ruby" width="500" height="677" loading="lazy" style="max-width:15rem">
+      <figcaption class="credit"><strong>Jack Ruby</strong>, 52 ans, patron de boîte de nuit. Il tue Oswald le 24 novembre, en direct à la télévision. Photo police de Dallas, domaine public.</figcaption>
+    </figure>
+  </div>
+  <div class="encadre note" style="margin-top:1.4rem">
+    <span class="tete">Pourquoi c’est important</span>
+    <p>Sans procès, aucune preuve n’a été débattue devant un juge. Ce sont des commissions qui ont dit la vérité officielle, et elles se sont contredites. C’est l’objet de la pièce suivante.</p>
+  </div>
+  <div class="suite"><a href="#enquetes">Suite : soixante ans d’enquêtes →</a></div>
+</section>
+
+<!-- ═════════ 03 · ENQUÊTES ═════════ -->
+<section class="piece" id="enquetes" data-titre="Soixante ans d’enquêtes">
+  <header class="entete">
+    <p class="cote">Pièce <b>03</b> · Chapitre 3 du rapport, p. 14-25</p>
+    <h2>Soixante ans d’enquêtes, onze versions officielles</h2>
+    <p class="chapo">De 1963 à 2013, l’État américain s’est prononcé onze fois sur l’assassinat. Les conclusions se contredisent. Touchez une date pour ouvrir la fiche.</p>
+  </header>
+
+  <div class="filtres" id="filtre-types" aria-label="Filtrer par type de conclusion"></div>
+  <div class="frise" id="frise" role="tablist" aria-label="Les onze déclarations officielles"></div>
+  <article class="decl" id="decl" aria-live="polite"></article>
+
+  <figure class="img" style="max-width:44rem">
+    <img src="assets/img/warren-lbj.jpg" alt="Les sept membres de la Commission Warren remettent leur rapport au président Johnson dans le Bureau ovale" width="1280" height="986" loading="lazy">
+    <figcaption class="credit">24 septembre 1964 : la Commission Warren remet son rapport au président Johnson. Photo Cecil Stoughton, domaine public.</figcaption>
+  </figure>
+
+  <div class="duo" style="margin-top:1rem">
+    <figure class="img">
+      <img src="assets/img/carabine.jpg" alt="Une carabine à verrou munie d'une lunette, photographiée sur fond blanc" width="1280" height="329" loading="lazy">
+      <figcaption class="credit">La carabine Mannlicher-Carcano retrouvée au 6ᵉ étage du dépôt de livres. Archives nationales, domaine public.</figcaption>
+    </figure>
+    <figure class="img">
+      <img src="assets/img/ce399.jpg" alt="Une balle de cuivre presque intacte posée sous une règle graduée" width="500" height="499" loading="lazy" style="max-width:15rem">
+      <figcaption class="credit">La pièce CE 399, dite « balle unique » : selon la Commission Warren, elle a blessé à la fois Kennedy et Connally. Ses détracteurs la jugent trop intacte pour cela. Archives nationales, domaine public.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Résultat : une position officielle coupée en quatre</h3>
+  <p class="prose">Le rapport résume ainsi l’état des lieux. L’État américain tient aujourd’hui quatre positions à la fois.</p>
+  <div class="quatre" style="margin-top:1rem">
+    <div style="--c:var(--v-seul)"><span class="k">Position de travail</span><strong>Tireur seul</strong><span>Depuis la lettre du ministère de la Justice de 1988.</span></div>
+    <div style="--c:var(--v-complot)"><span class="k">Dernier verdict d’enquête</span><strong>Complot probable</strong><span>HSCA, 1979. Jamais remplacé par une autre enquête.</span></div>
+    <div style="--c:var(--v-neutre)"><span class="k">Posture des archives</span><strong>Pas de verdict</strong><span>ARRB, 1998 : publier, sans interpréter.</span></div>
+    <div style="--c:var(--v-recit)"><span class="k">Histoire interne de la CIA</span><strong>Une dissimulation, dite « bénigne »</strong><span>Étude Robarge, 2013.</span></div>
+  </div>
+  <div class="encadre" style="margin-top:1.4rem">
+    <span class="tete">L’idée à retenir</span>
+    <p>À chaque déclaration, l’État a reconnu un peu plus de dissimulation : enquête « déficiente » en 1976, soutien « passif, réactif et sélectif » en 2013. Pourtant la conclusion officielle sur le crime, elle, n’a jamais été rouverte. Le rapport appelle cela une asymétrie : <mark>les aveux grandissent, le verdict ne bouge pas.</mark></p>
+  </div>
+  <div class="suite"><a href="#revelations">Suite : ce qu’on sait maintenant →</a></div>
+</section>
+
+<!-- ═════════ 04 · RÉVÉLATIONS ═════════ -->
+<section class="piece" id="revelations" data-titre="Ce qu’on sait maintenant">
+  <header class="entete">
+    <p class="cote">Pièce <b>04</b> · Chapitre 4 du rapport, p. 26-43</p>
+    <h2>Ce qu’on sait maintenant : sept révélations</h2>
+    <p class="chapo">Sept faits qu’aucune des enquêtes précédentes ne connaissait. Le rapport les dit « vérifiés et vérifiables », quelle que soit l’idée que l’on se fait du crime. Pour chacun : ce qui est nouveau, et ce que cela ne prouve pas.</p>
+  </header>
+  <div class="legende" style="margin-bottom:1rem">
+    <span class="etiq etabli"><span>Établi par un document</span></span>
+    <span class="etiq temoin"><span>Témoignage</span></span>
+    <span class="etiq interp"><span>Interprétation du rapport</span></span>
+    <span class="etiq conteste"><span>Contesté ou à nuancer</span></span>
+  </div>
+  <div class="fiches" id="fiches"></div>
+
+  <h3>Le dossier Oswald à la CIA, en pages</h3>
+  <figure class="graph">
+    <span class="titre-g">180 pages réunies avant l’attentat, par origine</span>
+    <div class="pile" id="pile" role="img" aria-label="Répartition des 180 pages : FBI 111, CIA 33, département d'État 28, Marine et Immigration 8"></div>
+    <ul class="pile-leg" id="pile-leg"></ul>
+    <figcaption>En 1964, Richard Helms qualifie ces informations de « probablement minimales ». Décompte du comité, enveloppes de transmission comprises. Source : rapport, p. 29 et 32.</figcaption>
+  </figure>
+
+  <h3>Oswald suivi « étape par étape »</h3>
+  <p class="prose">Helms disait avoir « l’impression » que la CIA n’était pas tenue au courant des déplacements d’Oswald. Les documents montrent six étapes, six signalements.</p>
+  <ol class="parcours" id="parcours" style="margin-top:1rem"></ol>
+  <p class="petit" style="margin-top:.6rem">Source : rapport, p. 32-33, notes 14 à 22.</p>
+  <div class="duo" style="margin-top:1.4rem">
+    <figure class="img">
+      <img src="assets/img/oswald-tracts.jpg" alt="Oswald, en chemise blanche et cravate, distribue des tracts sur un trottoir de La Nouvelle-Orléans" width="529" height="419" loading="lazy">
+      <figcaption class="credit">Août 1963, La Nouvelle-Orléans : Oswald distribue des tracts du comité « Fair Play for Cuba ». Pièce de la Commission Warren, domaine public.</figcaption>
+    </figure>
+    <div class="encadre note">
+      <span class="tete">L’affaire Joannides en quatre dates</span>
+      <ol class="etapes" style="grid-template-columns:1fr 1fr">
+        <li><b>1963</b><strong>Il finance les étudiants cubains</strong><p>qui s’opposent à Oswald et alimentent la presse.</p></li>
+        <li><b>1978</b><strong>Il fait la liaison avec le HSCA</strong><p>sans dire son rôle de 1963.</p></li>
+        <li><b>1998</b><strong>La CIA nie</strong><p>à l’ARRB l’existence de « Howard ».</p></li>
+        <li class="cle"><b>2025</b><strong>Le faux permis « Howard Gebler »</strong><p>sort de son dossier personnel.</p></li>
+      </ol>
+    </div>
+  </div>
+  <div class="suite"><a href="#secret">Suite : la mécanique du secret →</a></div>
+</section>
+
+<!-- ═════════ 05 · SECRET ═════════ -->
+<section class="piece" id="secret" data-titre="La mécanique du secret">
+  <header class="entete">
+    <p class="cote">Pièce <b>05</b> · Chapitres 1, 5 et 6 du rapport</p>
+    <h2>La mécanique du secret</h2>
+    <p class="chapo">Comment un crime commis devant des centaines de témoins a-t-il produit des millions de pages classées ? Et comment une loi a-t-elle fini par les ouvrir ?</p>
+  </header>
+
+  <h3>1991 : ce qui était encore sous clé</h3>
+  <figure class="graph">
+    <span class="titre-g">Pages inaccessibles au public, trente ans après les faits</span>
+    <div class="barres" id="g-scelles"></div>
+    <figcaption>La barre hachurée est une estimation : la CIA avait publié environ 11 000 pages sur 250 000 à 300 000. Source : rapport, p. 45, d’après le rapport du Sénat nᵒ 102-328 (1992).</figcaption>
+  </figure>
+  <div class="prose">
+    <p>Le rapport fait remonter cette culture du secret à la loi sur l’espionnage de 1917, puis à la création de la CIA en 1947. La guerre froide a fait accepter, en temps de paix, des règles de temps de guerre. Il cite le sénateur Daniel Patrick Moynihan :</p>
+  </div>
+  <blockquote style="margin-top:.9rem">
+    <p>Le secret officiel est un tel affront au principe démocratique qu’il ne faut pas grand talent pour retourner l’arme du secret contre ceux qui s’en servent, et soutenir que des dirigeants qui cachent leurs délibérations ne peuvent rien préparer de bon.</p>
+    <footer>Daniel Patrick Moynihan, 1995, cité p. 48 (traduction condensée)</footer>
+  </blockquote>
+
+  <h3>De la loi à l’ouverture : trente-quatre ans</h3>
+  <ol class="chrono" id="loi"></ol>
+
+  <h3>Les vagues de publication</h3>
+  <figure class="graph">
+    <span class="titre-g">Documents mis en ligne par les Archives nationales, par vague</span>
+    <div class="barres" id="g-vagues"></div>
+    <figcaption>Attention : les vagues de 2017 à 2023 publiaient surtout de nouvelles versions de documents déjà connus, avec moins de passages noircis. Celle de 2025-2026 a levé les derniers. Source : rapport, p. 6 et 57-58.</figcaption>
+  </figure>
+
+  <h3>Le bilan de l’ARRB, et ce qui a déraillé ensuite</h3>
+  <div class="chiffres" style="margin-top:0">
+    <div><b>319 106</b><span>documents versés à la collection</span></div>
+    <div><b>265 000</b><span>publiés intégralement dès les années 1990</span></div>
+    <div><b>54 000</b><span>reportés, à 80 % à la demande de la CIA et du FBI</span></div>
+    <div><b>27 000</b><span>décisions écrites, chacune avec une date de sortie</span></div>
+    <div><b>97 %</b><span>de ces décisions sont aujourd’hui introuvables aux Archives</span></div>
+    <div><b>1 500</b><span>passages noircis au plus auraient dû subsister en 2017, selon le juge Tunheim</span></div>
+  </div>
+  <div class="deux" style="margin-top:1.2rem">
+    <div class="carte">
+      <h4>Ce que l’ARRB a fait sortir</h4>
+      <ul>
+        <li>L’opération Northwoods : un plan de l’état-major proposant de faux attentats pour accuser Cuba.</li>
+        <li>Les notes manuscrites des interrogatoires d’Oswald.</li>
+        <li>Les enregistrements où Johnson invoque le risque d’une guerre mondiale pour composer la Commission Warren.</li>
+        <li>Les dépositions de dix participants à l’autopsie et de cinq médecins de Parkland.</li>
+        <li>Les archives du procureur Garrison.</li>
+      </ul>
+      <p class="petit">Rapport, p. 53-54</p>
+    </div>
+    <div class="carte">
+      <h4>Ce que le rapport reproche aux Archives nationales</h4>
+      <ul>
+        <li>Des retards de 11 à 25 ans sur les dates fixées par l’ARRB. Sur un millier de décisions retrouvées, aucune ne semble avoir été respectée à temps.</li>
+        <li>Les décisions de l’ARRB n’ont jamais été publiées.</li>
+        <li>Plus de 300 000 chemises de travail de l’ARRB sont introuvables.</li>
+        <li>Le guide et l’index exigés par la loi n’existent pas.</li>
+      </ul>
+      <p class="petit">Rapport, p. 56-57. Le chiffre du premier point vient d’une analyse de deux chercheurs indépendants, que le rapport reprend avec prudence : « semble indiquer ».</p>
+    </div>
+  </div>
+  <figure class="img" style="max-width:36rem">
+    <img src="assets/img/archives-ii.jpg" alt="Le bâtiment moderne des Archives nationales à College Park" width="900" height="665" loading="lazy">
+    <figcaption class="credit">Les Archives nationales à College Park (Maryland), où est conservée la collection JFK. Photo NARA, domaine public.</figcaption>
+  </figure>
+  <div class="encadre nouveau">
+    <span class="tete">Le verdict du rapport</span>
+    <p>« La prémisse, et la promesse, de la loi de 1992 ont été largement tenues. » Mais la loi exige la publication de <em>chaque</em> document, et l’état de la collection ne permet à personne de dire si c’est fait. (p. 4 et 59)</p>
+  </div>
+  <div class="suite"><a href="#manques">Suite : ce qui manque encore →</a></div>
+</section>
+
+<!-- ═════════ 06 · MANQUES ═════════ -->
+<section class="piece" id="manques" data-titre="Ce qui manque encore">
+  <header class="entete">
+    <p class="cote">Pièce <b>06</b> · Chapitre 7 et annexes A, B, C</p>
+    <h2>Ce qui manque encore</h2>
+    <p class="chapo">Le comité a réclamé des documents précis. Certains sont arrivés, d’autres non. Voici l’inventaire.</p>
+  </header>
+  <div class="filtres" id="filtre-manques"></div>
+  <div class="tab"><table id="t-manques"><thead><tr><th>Statut</th><th>Document</th><th>Ce qu’on en sait</th><th>Réf.</th></tr></thead><tbody></tbody></table></div>
+
+  <h3>Une pièce à part : la lettre de Jack Ruby</h3>
+  <div class="prose">
+    <p>La famille de Gordon McLendon, patron de la radio la plus écoutée de Dallas en 1963, a remis au comité la photocopie d’une lettre sortie clandestinement de la prison de Ruby. Deux experts indépendants ont authentifié l’écriture. McLendon l’avait montrée au HSCA en 1978, qui ne l’a pas versée au dossier.</p>
+  </div>
+  <div class="lettre" style="margin-top:1rem">
+    <span class="pg">Extraits de la transcription, annexe B, p. 67-68 (traduction)</span>
+    <p>« Dis-lui que je t’ai dit que j’ai été piégé. […] Johnson est derrière tout cela, et il a trompé le monde. […] Dis-lui que Johnson était au courant du meurtre de Kennedy avant qu’il ait lieu. […] Dis à Joe d’essayer de comprendre comment Oswald a commencé à travailler à l’entrepôt de livres des semaines avant que le président sache lui-même qu’il ferait le voyage à Dallas. »</p>
+  </div>
+  <div class="encadre limite" style="margin-top:1rem">
+    <span class="tete">À lire avec prudence</span>
+    <p>Ce qui est authentifié, c’est l’écriture, pas le contenu. Le comité « ne porte aucun autre jugement » sur la lettre. Elle n’est pas datée. Ruby y tient aussi des propos délirants sur le sort des Juifs à l’étranger, et le psychiatre qui l’avait déclaré fou en 1964 est justement le Dr West de la révélation nᵒ 2. La lettre montre ce que Ruby affirmait en prison. Elle ne prouve pas que c’était vrai.</p>
+  </div>
+
+  <h3>Les sept recommandations</h3>
+  <ol class="parcours" id="recos"></ol>
+  <p class="petit" style="margin-top:.6rem">Rapport, chapitre 7, p. 61-62.</p>
+  <div class="suite"><a href="#recul">Suite : lire avec recul →</a></div>
+</section>
+
+<!-- ═════════ 07 · RECUL ═════════ -->
+<section class="piece" id="recul" data-titre="Lire avec recul">
+  <header class="entete">
+    <p class="cote">Pièce <b>07</b> · Notre lecture critique</p>
+    <h2>Lire avec recul</h2>
+    <p class="chapo">Un bon dossier donne aussi les raisons de douter de lui-même. Cette page n’est pas dans le rapport : c’est notre mode d’emploi pour le lire.</p>
+  </header>
+
+  <h3>Ce que les documents établissent, et ce qu’ils n’établissent pas</h3>
+  <div class="tab"><table>
+    <thead><tr><th>Les archives montrent que…</th><th>Elles ne montrent pas que…</th></tr></thead>
+    <tbody>
+      <tr><td>La CIA suivait Oswald depuis 1959 et ouvrait son courrier.</td><td>La CIA dirigeait ou manipulait Oswald.</td></tr>
+      <tr><td>Des responsables de la CIA ont trompé trois enquêtes sur ce point.</td><td>Ils mentaient pour couvrir un rôle dans le crime plutôt que des méthodes illégales.</td></tr>
+      <tr><td>Un officier de la CIA finançait le groupe cubain en conflit avec Oswald, puis a freiné l’enquête du Congrès.</td><td>Cet officier ou l’Agence connaissait un projet d’attentat. Le rapport l’écrit en toutes lettres.</td></tr>
+      <tr><td>Des dizaines de soignants et de policiers ont cru à un tir venu de l’avant.</td><td>Qu’il y a eu un tir de face. L’autopsie et trois expertises disent le contraire.</td></tr>
+      <tr><td>Robert Kennedy croyait, en décembre 1963, à un complot.</td><td>Qu’il avait raison, ni sur quoi il se fondait.</td></tr>
+      <tr><td>Le secret maintenu jusqu’en 2025 ne protégeait rien d’essentiel.</td><td>Que tout est désormais public.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Qui a tenu la plume</h3>
+  <div class="prose">
+    <p>C’est un rapport des services d’une commission parlementaire, pas un jugement ni une étude universitaire. La commission est présidée par un élu républicain ; le groupe de travail compte des élus des deux partis, et le chef de file démocrate y défend lui aussi la déclassification.</p>
+    <p>Le premier nom cité dans les remerciements est celui de Jefferson Morley, journaliste, qui fut aussi le premier témoin entendu. Il a poursuivi la CIA en justice à partir de 2003 pour obtenir les dossiers de George Joannides. Plusieurs autres contributeurs sont des chercheurs indépendants engagés de longue date pour l’ouverture des archives. Leur connaissance des documents est réelle. Leur point de vue, critique envers la CIA, oriente aussi le choix des sept révélations.</p>
+  </div>
+
+  <h3>Les voix sceptiques, entendues aux auditions</h3>
+  <div class="trois">
+    <blockquote><p>Pas de vérités cachées. Pas de révélations fracassantes. Ce n’est pas l’histoire bouleversée, c’est l’histoire remastérisée : la même fin, en meilleure résolution.</p><footer>Alexis Coe, historienne, 20 mai 2025 (p. 11)</footer></blockquote>
+    <blockquote><p>Presque tous les dossiers autrefois classifiés sont maintenant publics et ne montrent aucune preuve d’un complot de la CIA.</p><footer>Jasmine Crockett, représentante démocrate, 1ᵉʳ avril 2025 (p. 8)</footer></blockquote>
+    <blockquote><p>Cette publication ne nous a pas vraiment livré de preuve irréfutable, mais elle a causé beaucoup de dégâts collatéraux.</p><footer>Summer Lee, représentante démocrate, à propos des données personnelles diffusées (p. 8)</footer></blockquote>
+  </div>
+
+  <h3>D’où venaient les tirs ? Ce que disaient tous les témoins</h3>
+  <div class="prose">
+    <p>Le rapport cite 21 policiers qui ont cru à un tir de face. Pour situer ce chiffre, voici le recensement fait par le HSCA en 1979 de tous les témoins de la place dont on avait une déclaration. Les témoignages auditifs sont fragiles : la place renvoie les échos.</p>
+  </div>
+  <figure class="graph">
+    <span class="titre-g">Origine des tirs selon 178 témoins de Dealey Plaza</span>
+    <div class="barres" id="g-temoins"></div>
+    <figcaption>Source hors rapport : HSCA, rapport final, section I.B (1979). Nombre de témoins par réponse.</figcaption>
+  </figure>
+
+  <h3>Ce que pensent les Américains</h3>
+  <figure class="graph">
+    <span class="titre-g">Part des Américains qui pensent que d’autres personnes étaient impliquées</span>
+    <div class="svgbox" id="g-gallup"></div>
+    <figcaption>Sondages Gallup, 1963-2023, en % des adultes. Depuis 1963, une majorité doute de la thèse du tireur seul. Source hors rapport : Gallup, 2023.</figcaption>
+  </figure>
+
+  <h3>Les traces d’un document de travail</h3>
+  <div class="prose">
+    <p>Le texte porte quelques marques de brouillon, utiles à connaître quand on le cite :</p>
+    <ul>
+      <li>Une note garde une mention d’attente, « [TK: routing slip citation] » (p. 41, note 8). La référence de ce bordereau n’est donc pas fournie.</li>
+      <li>La numérotation des annexes saute (de 5 à 7 dans l’annexe A) et les pages 43-44 sont vides.</li>
+      <li>L’acousticien du HSCA y est appelé « Robert » Barger (p. 21). Il se prénommait James.</li>
+      <li>La première diffusion télévisée du film de Zapruder est datée de février 1975 (p. 19). L’émission d’ABC est passée le 6 mars 1975.</li>
+    </ul>
+    <p>Rien de cela ne touche au fond. Mais sur un sujet aussi disputé, mieux vaut vérifier chaque citation dans le document d’origine. Les liens sont à la pièce 12.</p>
+  </div>
+  <div class="suite"><a href="#savoirs">Suite : qui produit le savoir →</a></div>
+</section>
+
+<!-- ═════════ 08 · SAVOIRS ═════════ -->
+<section class="piece" id="savoirs" data-titre="Qui produit le savoir">
+  <header class="entete">
+    <p class="cote">Pièce <b>08</b> · Hors rapport</p>
+    <h2>Qui produit le savoir sur l’affaire</h2>
+    <p class="chapo">Soixante ans de travaux, de qualité très inégale. Voici comment s’y retrouver, et les ouvrages qui ont compté.</p>
+  </header>
+
+  <h3>Quatre familles de sources</h3>
+  <div class="trois">
+    <div class="carte"><h4>1. Les enquêtes officielles</h4><p>Commissions, rapports, auditions sous serment. Elles ont accès aux témoins et aux pièces, mais dépendent des agences qu’elles interrogent. Détail à la pièce 03.</p></div>
+    <div class="carte"><h4>2. Les fonds d’archives</h4><p>Les Archives nationales conservent près de cinq millions de pages. La fondation Mary Ferrell et le National Security Archive les mettent en ligne et les indexent. C’est la matière première.</p></div>
+    <div class="carte"><h4>3. Les chercheurs indépendants</h4><p>Journalistes, juristes, passionnés. Ce sont eux qui ont lu les documents un par un et repéré les incohérences. Le meilleur y côtoie le pire.</p></div>
+    <div class="carte"><h4>4. Les historiens</h4><p>Ils sont peu nombreux à s’être risqués sur ce terrain. Leurs travaux replacent l’affaire dans la guerre froide et les archives soviétiques.</p></div>
+  </div>
+
+  <h3>Une échelle pour juger une affirmation</h3>
+  <ol class="etapes">
+    <li class="cle"><b>1</b><strong>Un document d’époque</strong><p>Câble, mémo, bordereau signé. Le plus solide, à condition de savoir qui l’a écrit et pour qui.</p></li>
+    <li><b>2</b><strong>Un témoignage sous serment proche des faits</strong><p>Les dépositions de 1964, par exemple.</p></li>
+    <li><b>3</b><strong>Un souvenir tardif</strong><p>Sincère, souvent précieux, mais la mémoire se reconstruit en soixante ans.</p></li>
+    <li><b>4</b><strong>Une interprétation</strong><p>Ce qu’un auteur déduit des trois premiers. C’est là que les avis divergent.</p></li>
+  </ol>
+
+  <h3>Les ouvrages qui ont fait date</h3>
+  <ul class="livres" id="livres"></ul>
+  <p class="petit" style="margin-top:.6rem">Sélection de ce site. L’étiquette indique la thèse défendue, pas la qualité du travail. Les livres ne sont pas traduits en français, sauf exception.</p>
+
+  <h3>Où consulter les documents soi-même</h3>
+  <div class="trois">
+    <a class="carte" href="https://www.archives.gov/research/jfk" style="text-decoration:none;color:inherit"><h4>Archives nationales</h4><p>La collection officielle, avec les publications de 2025 et 2026.</p><span class="petit">archives.gov/research/jfk</span></a>
+    <a class="carte" href="https://www.maryferrell.org/" style="text-decoration:none;color:inherit"><h4>Mary Ferrell Foundation</h4><p>La plus grande bibliothèque en ligne sur l’affaire. Le rapport y renvoie dans la plupart de ses notes.</p><span class="petit">maryferrell.org</span></a>
+    <a class="carte" href="https://nsarchive.gwu.edu/" style="text-decoration:none;color:inherit"><h4>National Security Archive</h4><p>Centre de recherche de l’université George Washington. Analyses documentées des publications.</p><span class="petit">nsarchive.gwu.edu</span></a>
+    <a class="carte" href="https://www.jfk.org/" style="text-decoration:none;color:inherit"><h4>Sixth Floor Museum</h4><p>Le musée installé dans l’ancien dépôt de livres. Il conserve le film de Zapruder et des centaines de témoignages filmés.</p><span class="petit">jfk.org</span></a>
+  </div>
+  <div class="suite"><a href="#videos">Suite : vidéothèque →</a></div>
+</section>
+
+<!-- ═════════ 09 · VIDÉOS ═════════ -->
+<section class="piece" id="videos" data-titre="Vidéothèque">
+  <header class="entete">
+    <p class="cote">Pièce <b>09</b> · Images et sons</p>
+    <h2>Vidéothèque</h2>
+    <p class="chapo">Les auditions du Congrès, les images de 1963, les enregistrements de la Maison-Blanche et des points de vue opposés. Toutes les vidéos viennent de chaînes officielles et sont en anglais.</p>
+  </header>
+  <div class="filtres" id="filtre-videos"></div>
+  <div class="videos" id="liste-videos"></div>
+  <p class="petit" style="margin-top:1rem">Le film de Zapruder montre la mort du président. Nous ne l’affichons pas ici. Il est conservé par le <a href="https://www.jfk.org/">Sixth Floor Museum</a>.</p>
+  <div class="suite"><a href="#personnages">Suite : qui est qui →</a></div>
+</section>
+
+<!-- ═════════ 10 · PERSONNAGES ═════════ -->
+<section class="piece" id="personnages" data-titre="Qui est qui">
+  <header class="entete">
+    <p class="cote">Pièce <b>10</b> · Répertoire</p>
+    <h2>Qui est qui</h2>
+    <p class="chapo">Quarante noms reviennent dans le rapport. Les voici, classés.</p>
+  </header>
+  <div class="filtres" id="filtre-gens"><input type="search" id="cherche-gens" placeholder="Chercher un nom…" aria-label="Chercher un nom"></div>
+  <div class="gens" id="liste-gens"></div>
+  <div class="suite"><a href="#lexique">Suite : lexique →</a></div>
+</section>
+
+<!-- ═════════ 11 · LEXIQUE ═════════ -->
+<section class="piece" id="lexique" data-titre="Lexique">
+  <header class="entete">
+    <p class="cote">Pièce <b>11</b> · Sigles et jargon</p>
+    <h2>Lexique</h2>
+    <p class="chapo">Les sigles et noms de code du dossier, en clair.</p>
+  </header>
+  <div class="filtres"><input type="search" id="cherche-lex" placeholder="Chercher un sigle ou un mot…" aria-label="Chercher dans le lexique"></div>
+  <dl class="lexique" id="liste-lex"></dl>
+  <div class="suite"><a href="#sources">Suite : sources →</a></div>
+</section>
+
+<!-- ═════════ 12 · SOURCES ═════════ -->
+<section class="piece" id="sources" data-titre="Sources et crédits">
+  <header class="entete">
+    <p class="cote">Pièce <b>12</b> · Pour vérifier</p>
+    <h2>Sources et crédits</h2>
+    <p class="chapo">Tout ce qui est écrit ici peut être contrôlé. Les numéros de page renvoient au rapport du 30 novembre 2026.</p>
+  </header>
+  <div class="sources" id="liste-sources"></div>
+  <h3>Crédits des images</h3>
+  <div class="tab"><table id="t-credits"><thead><tr><th>Image</th><th>Auteur ou origine</th></tr></thead><tbody></tbody></table></div>
+  <p class="petit" style="margin-top:.6rem">Toutes les photos sont dans le domaine public aux États-Unis et proviennent de Wikimedia Commons.</p>
+
+  <footer class="pied-page">
+    <p><strong>À propos de ce site.</strong> Synthèse et traduction réalisées à partir du rapport, complétées par des sources extérieures signalées comme telles. Les citations sont traduites de l’anglais ; en cas de doute, le texte original fait foi. Ce site ne défend aucune thèse sur l’assassinat.</p>
+    <p>Rédigé avec l’aide de Claude, d’Anthropic. Dernière mise à jour : 2 décembre 2026.</p>
+  </footer>
+</section>
+
+</main>
+</div>
+
+<div class="bulle" id="bulle" role="tooltip" hidden></div>
+
+<script src="assets/js/donnees.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
